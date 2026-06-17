@@ -1,0 +1,7 @@
+embedding_size: 128
+lr: 0.001
+margin: 0.25
+anchor_modality: rgb
+positive_modality: rgb
+negative_modality: rgb
+rgb_layers_not_frozen: 4
